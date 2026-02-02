@@ -1,0 +1,15 @@
+FRUITS-360 CLASSIFIER TRAINING SUMMARY
+======================================================================
+Training Date: 2026-01-30 07:59:23
+Dataset: c:\Users\afzal\Downloads\fruitsveg\fruits-360_100x100\fruits-360
+Number of Classes: 245
+Training Samples: 115508
+Validation Samples: 12744
+Test Samples: 42749
+Training Epochs: 2
+Fine-tuning Epochs: 1
+Test Accuracy: 0.18%
+Test Top-5 Accuracy: 1.74%
+Test Loss: 18.1789
+Model Output: ../assets/models/fruits_classifier.tflite
+Labels Output: ../assets/models/fruits_labels.json

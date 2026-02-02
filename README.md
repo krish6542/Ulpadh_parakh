@@ -1,4 +1,4 @@
-# Fasal-Parakh 🌾
+# Ulpadh-Parakh 🌾
 
 **Just-in-Time Harvest Decision App** - A smart farming assistant that helps farmers make data-driven decisions about when to sell or store their produce for maximum profit.
 
